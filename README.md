@@ -1,4 +1,4 @@
-![MEOWCORE: Dispensador de alimento para mascotas](banner.webp)
+![MEOWCORE: Dispensador de alimento para mascotas](https://raw.githubusercontent.com/zonfriq/zonfriq/d0674320baa77bd6dd269ae9efeffa39ccdb4d64/docs/portadas/meowcore.webp)
 
 # MEOWCORE
 
